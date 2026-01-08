@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Top rated games on SHB-X - Discover the best games">
+    <title>Top Games - SHB-X</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="nav-brand">
+                <h1>SHB-X</h1>
+                <span class="tagline">Game Hub</span>
+            </div>
+            
+            <ul class="nav-menu">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="games.html">All Games</a></li>
+                <li><a href="top-games.html" class="active">Top Games</a></li>
+                <li><a href="about.html">About</a></li>
+            </ul>
+            
+            <div class="nav-toggle" id="navToggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    
+    <section class="page-header">
+        <div class="container">
+            <h1>🏆 Top Rated Games</h1>
+            <p>The highest rated games in our collection</p>
+        </div>
+    </section>
+
+    
+    <section class="top-games-showcase">
+        <div class="container">
+    
+            <div class="podium-section">
+                <h2 class="section-title">Hall of Fame</h2>
+                <div class="podium-grid" id="podiumGames">
+    
+                </div>
+            </div>
+
+    
+            <div class="top-games-list">
+                <h2 class="section-title">Top Ranked Games</h2>
+                <div class="ranked-games-grid" id="rankedGames">
+                   
+                </div>
+            </div>
+        </div>
+    </section>
+
+   
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>SHB-X</h3>
+                    <p>Your go-to platform for game discovery and reviews.</p>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="games.html">Browse Games</a></li>
+                        <li><a href="top-games.html">Top Rated</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Disclaimer</h4>
+                    <p>SHB-X does not host or distribute games. All game links redirect to official stores.</p>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2025 SHB-X. College Project. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    
+    <script src="js/data.js"></script>
+    <script src="js/main.js"></script>
+    <script>
+        
+        document.addEventListener('DOMContentLoaded', function() {
+            loadTopGames();
+        });
+
+        function loadTopGames() {
+            const topGames = getTopRatedGames();
+            
+            
+            const podiumContainer = document.getElementById('podiumGames');
+            const podium = topGames.slice(0, 3);
+            
+            podiumContainer.innerHTML = '';
+            podium.forEach((game, index) => {
+                const medal = ['🥇', '🥈', '🥉'][index];
+                const rank = index + 1;
+                
+                const podiumCard = document.createElement('div');
+                podiumCard.className = 'podium-card';
+                podiumCard.onclick = () => viewGameDetails(game.id);
+                
+                podiumCard.innerHTML = `
+                    <div class="podium-rank">${medal} #${rank}</div>
+                    <img src="${game.image}" alt="${game.title}" class="podium-image">
+                    <div class="podium-content">
+                        <h3>${game.title}</h3>
+                        <span class="game-card-genre">${game.genre}</span>
+                        <div class="game-card-rating">
+                            ${generateStarRating(game.rating)} ${game.rating}/5
+                        </div>
+                        <p class="podium-description">${game.description.substring(0, 100)}...</p>
+                        <a href="${getSteamURL(game.steamId)}" target="_blank" class="btn-get-game" onclick="event.stopPropagation()">
+                            Get on Steam
+                        </a>
+                    </div>
+                `;
+                
+                podiumContainer.appendChild(podiumCard);
+            });
+            
+            
+            const rankedContainer = document.getElementById('rankedGames');
+            const remainingGames = topGames.slice(3);
+            
+            rankedContainer.innerHTML = '';
+            remainingGames.forEach((game, index) => {
+                const rank = index + 4;
+                
+                const rankedCard = document.createElement('div');
+                rankedCard.className = 'ranked-game-card';
+                
+                rankedCard.innerHTML = `
+                    <div class="rank-number">#${rank}</div>
+                    <img src="${game.image}" alt="${game.title}" class="ranked-image" onclick="viewGameDetails(${game.id})">
+                    <div class="ranked-content">
+                        <h3 onclick="viewGameDetails(${game.id})" style="cursor: pointer;">${game.title}</h3>
+                        <span class="game-card-genre">${game.genre}</span>
+                        <div class="game-card-rating">
+                            ${generateStarRating(game.rating)} ${game.rating}/5
+                        </div>
+                        <a href="${getSteamURL(game.steamId)}" target="_blank" class="btn-get-game">
+                            Get on Steam
+                        </a>
+                    </div>
+                `;
+                
+                rankedContainer.appendChild(rankedCard);
+            });
+        }
+    </script>
+</body>
+</html>

@@ -1,0 +1,1308 @@
+
+:root {
+    --primary-color: #00d9ff;
+    --secondary-color: #ff006e;
+    --dark-bg: #0a0e27;
+    --card-bg: #1a1f3a;
+    --text-white: #ffffff;
+    --text-gray: #b8c1ec;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: var(--dark-bg);
+    color: var(--text-white);
+    line-height: 1.6;
+}
+
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+
+.navbar {
+    background-color: var(--card-bg);
+    padding: 1rem 0;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.5);
+}
+
+.navbar .container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+
+.nav-brand h1 {
+    font-size: 1.8rem;
+    color: var(--primary-color);
+}
+
+.tagline {
+    font-size: 0.9rem;
+    color: var(--text-gray);
+}
+
+
+.nav-menu {
+    display: flex;
+    list-style: none;
+    gap: 2rem;
+}
+
+.nav-menu a {
+    color: var(--text-gray);
+    text-decoration: none;
+    font-weight: 500;
+    transition: color 0.3s;
+}
+
+.nav-menu a:hover {
+    color: var(--primary-color);
+}
+
+.nav-menu a.active {
+    color: var(--primary-color);
+    border-bottom: 2px solid var(--primary-color);
+}
+
+
+.nav-toggle {
+    display: none;
+    flex-direction: column;
+    gap: 5px;
+    cursor: pointer;
+}
+
+.nav-toggle span {
+    width: 25px;
+    height: 3px;
+    background: var(--primary-color);
+}
+
+
+.hero {
+    position: relative;
+    padding: 100px 20px;
+    text-align: center;
+    min-height: 500px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+}
+
+
+.slideshow-container {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: 1;
+}
+
+
+.slide {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    opacity: 0;
+    animation: slideAnimation 12s infinite;
+}
+
+
+.slide1 {
+    animation-delay: 0s;
+}
+
+.slide2 {
+    animation-delay: 4s;
+}
+
+.slide3 {
+    animation-delay: 8s;
+}
+
+
+.slide img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    filter: brightness(0.4);
+}
+
+
+@keyframes slideAnimation {
+    0% { opacity: 0; }
+    8% { opacity: 1; }
+    33% { opacity: 1; }
+    41% { opacity: 0; }
+    100% { opacity: 0; }
+}
+
+
+.hero-content {
+    position: relative;
+    z-index: 2;
+}
+
+.hero h2 {
+    font-size: 2.5rem;
+    margin-bottom: 1rem;
+    color: var(--primary-color);
+}
+
+.hero p {
+    font-size: 1.2rem;
+    color: var(--text-gray);
+    margin-bottom: 2rem;
+}
+
+
+.search-container {
+    display: flex;
+    max-width: 600px;
+    margin: 0 auto;
+    gap: 10px;
+}
+
+.search-input {
+    flex: 1;
+    padding: 15px 20px;
+    background: var(--dark-bg);
+    border: 2px solid var(--primary-color);
+    border-radius: 5px;
+    color: var(--text-white);
+    font-size: 1rem;
+}
+
+.search-input:focus {
+    outline: none;
+    border-color: var(--secondary-color);
+}
+
+.search-btn {
+    padding: 15px 30px;
+    background: var(--primary-color);
+    border: none;
+    border-radius: 5px;
+    color: var(--dark-bg);
+    font-weight: bold;
+    cursor: pointer;
+    transition: background 0.3s;
+}
+
+.search-btn:hover {
+    background: var(--secondary-color);
+}
+
+
+.featured-section,
+.stats-section {
+    padding: 60px 20px;
+}
+
+.section-title {
+    text-align: center;
+    font-size: 2rem;
+    margin-bottom: 2rem;
+    color: var(--primary-color);
+}
+
+
+.games-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+    gap: 30px;
+    margin-bottom: 2rem;
+}
+
+
+.game-card {
+    background: var(--card-bg);
+    border-radius: 10px;
+    overflow: hidden;
+    transition: transform 0.3s;
+    cursor: pointer;
+}
+
+.game-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 5px 20px rgba(0, 217, 255, 0.3);
+}
+
+.game-card-image {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    background: var(--dark-bg);
+}
+
+.game-card-content {
+    padding: 20px;
+}
+
+.game-card-title {
+    font-size: 1.2rem;
+    margin-bottom: 10px;
+}
+
+.game-card-genre {
+    display: inline-block;
+    padding: 5px 10px;
+    background: var(--primary-color);
+    color: var(--dark-bg);
+    border-radius: 15px;
+    font-size: 0.85rem;
+    margin-bottom: 10px;
+}
+
+.game-card-rating {
+    color: #ffd700;
+    font-size: 0.95rem;
+}
+
+
+.stats-section {
+    background: var(--card-bg);
+}
+
+.stats-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 30px;
+}
+
+.stat-card {
+    text-align: center;
+    padding: 30px;
+    background: var(--dark-bg);
+    border-radius: 10px;
+}
+
+.stat-card h3 {
+    font-size: 2.5rem;
+    color: var(--primary-color);
+    margin-bottom: 10px;
+}
+
+.stat-card p {
+    color: var(--text-gray);
+    font-size: 1rem;
+}
+
+
+.btn-primary {
+    display: inline-block;
+    padding: 15px 40px;
+    background: var(--primary-color);
+    color: var(--dark-bg);
+    text-decoration: none;
+    border-radius: 5px;
+    font-weight: bold;
+    transition: background 0.3s;
+}
+
+.btn-primary:hover {
+    background: var(--secondary-color);
+}
+
+.view-all-container {
+    text-align: center;
+}
+
+
+.footer {
+    background: var(--card-bg);
+    padding: 40px 20px 20px;
+    margin-top: 60px;
+}
+
+.footer-content {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 30px;
+    margin-bottom: 30px;
+}
+
+.footer-section h3,
+.footer-section h4 {
+    color: var(--primary-color);
+    margin-bottom: 15px;
+}
+
+.footer-section p {
+    color: var(--text-gray);
+}
+
+.footer-section ul {
+    list-style: none;
+}
+
+.footer-section ul li {
+    margin-bottom: 10px;
+}
+
+.footer-section ul li a {
+    color: var(--text-gray);
+    text-decoration: none;
+    transition: color 0.3s;
+}
+
+.footer-section ul li a:hover {
+    color: var(--primary-color);
+}
+
+.footer-bottom {
+    text-align: center;
+    padding-top: 20px;
+    border-top: 1px solid var(--dark-bg);
+    color: var(--text-gray);
+}
+
+
+.footer-bottom {
+    text-align: center;
+    padding-top: 20px;
+    border-top: 1px solid var(--dark-bg);
+    color: var(--text-gray);
+}
+
+/* ============================
+   GAMES PAGE STYLES
+============================ */
+.page-header {
+    background: var(--card-bg);
+    padding: 60px 20px;
+    text-align: center;
+}
+
+.page-header h1 {
+    font-size: 2.5rem;
+    color: var(--primary-color);
+    margin-bottom: 10px;
+}
+
+.page-header p {
+    color: var(--text-gray);
+    font-size: 1.1rem;
+}
+
+/* Filters Section */
+.filters-section {
+    padding: 30px 20px;
+    background: var(--dark-bg);
+}
+
+.filters-container {
+    display: flex;
+    gap: 15px;
+    flex-wrap: wrap;
+    align-items: center;
+}
+
+.filter-group {
+    flex: 1;
+    min-width: 200px;
+}
+
+.filter-input,
+.filter-select {
+    width: 100%;
+    padding: 12px 15px;
+    background: var(--card-bg);
+    border: 2px solid transparent;
+    border-radius: 5px;
+    color: var(--text-white);
+    font-size: 1rem;
+    transition: border-color 0.3s;
+}
+
+.filter-input:focus,
+.filter-select:focus {
+    outline: none;
+    border-color: var(--primary-color);
+}
+
+.filter-select {
+    cursor: pointer;
+}
+
+.btn-secondary {
+    padding: 12px 25px;
+    background: var(--card-bg);
+    border: 2px solid var(--primary-color);
+    color: var(--primary-color);
+    border-radius: 5px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: all 0.3s;
+}
+
+.btn-secondary:hover {
+    background: var(--primary-color);
+    color: var(--dark-bg);
+}
+
+.results-info {
+    margin-top: 20px;
+    text-align: center;
+}
+
+.results-info p {
+    color: var(--text-gray);
+    font-size: 1rem;
+}
+
+.games-section {
+    padding: 40px 20px 60px;
+}
+
+.no-results {
+    text-align: center;
+    padding: 60px 20px;
+}
+
+.no-results h3 {
+    font-size: 2rem;
+    color: var(--primary-color);
+    margin-bottom: 10px;
+}
+
+.no-results p {
+    color: var(--text-gray);
+}
+
+/* Get Game Button */
+.btn-get-game {
+    display: inline-block;
+    width: 100%;
+    padding: 12px;
+    background: var(--secondary-color);
+    color: var(--text-white);
+    text-align: center;
+    text-decoration: none;
+    border-radius: 5px;
+    font-weight: bold;
+    margin-top: 10px;
+    transition: background 0.3s;
+}
+
+.btn-get-game:hover {
+    background: var(--primary-color);
+    color: var(--dark-bg);
+}
+
+
+.game-header {
+    background: linear-gradient(135deg, var(--card-bg), var(--dark-bg));
+    padding: 60px 20px;
+}
+
+.game-header-content {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 40px;
+    align-items: center;
+}
+
+.game-header-info h1 {
+    font-size: 2.5rem;
+    color: var(--primary-color);
+    margin-bottom: 15px;
+}
+
+.game-meta {
+    display: flex;
+    gap: 15px;
+    align-items: center;
+    margin-bottom: 15px;
+}
+
+.game-genre-badge {
+    padding: 8px 15px;
+    background: var(--secondary-color);
+    color: var(--text-white);
+    border-radius: 20px;
+    font-size: 0.9rem;
+    font-weight: bold;
+}
+
+.game-rating-large {
+    color: #ffd700;
+    font-size: 1.2rem;
+    font-weight: bold;
+}
+
+.game-developer,
+.game-release {
+    color: var(--text-gray);
+    margin-bottom: 10px;
+}
+
+.game-tags {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+    margin: 20px 0;
+}
+
+.tag-badge {
+    padding: 5px 12px;
+    background: var(--card-bg);
+    border: 1px solid var(--primary-color);
+    color: var(--primary-color);
+    border-radius: 15px;
+    font-size: 0.85rem;
+}
+
+.btn-large {
+    padding: 18px 50px;
+    font-size: 1.1rem;
+    margin-top: 10px;
+}
+
+.game-header-image img {
+    width: 100%;
+    border-radius: 10px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+}
+
+
+.game-description-section {
+    padding: 60px 20px;
+    background: var(--dark-bg);
+}
+
+.game-description-section h2 {
+    color: var(--primary-color);
+    margin-bottom: 20px;
+}
+
+.game-description-section p {
+    color: var(--text-gray);
+    font-size: 1.1rem;
+    line-height: 1.8;
+}
+
+
+.game-trailer-section {
+    padding: 60px 20px;
+    background: var(--card-bg);
+}
+
+.game-trailer-section h2 {
+    color: var(--primary-color);
+    margin-bottom: 30px;
+    text-align: center;
+}
+
+.trailer-container {
+    max-width: 900px;
+    margin: 0 auto;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+}
+
+
+.reviews-section {
+    padding: 60px 20px;
+    background: var(--dark-bg);
+}
+
+.reviews-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 30px;
+}
+
+.reviews-header h2 {
+    color: var(--primary-color);
+}
+
+
+.review-form {
+    background: var(--card-bg);
+    padding: 30px;
+    border-radius: 10px;
+    margin-bottom: 40px;
+}
+
+.review-form h3 {
+    color: var(--primary-color);
+    margin-bottom: 20px;
+}
+
+.form-group {
+    margin-bottom: 20px;
+}
+
+.form-group label {
+    display: block;
+    color: var(--text-gray);
+    margin-bottom: 8px;
+    font-weight: bold;
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+    width: 100%;
+    padding: 12px 15px;
+    background: var(--dark-bg);
+    border: 2px solid transparent;
+    border-radius: 5px;
+    color: var(--text-white);
+    font-size: 1rem;
+    font-family: Arial, sans-serif;
+}
+
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+    outline: none;
+    border-color: var(--primary-color);
+}
+
+.form-actions {
+    display: flex;
+    gap: 15px;
+}
+
+
+.reviews-list {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.review-card {
+    background: var(--card-bg);
+    padding: 25px;
+    border-radius: 10px;
+    border-left: 4px solid var(--primary-color);
+}
+
+.review-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 15px;
+}
+
+.reviewer-info h4 {
+    color: var(--text-white);
+    margin-bottom: 5px;
+}
+
+.review-date {
+    color: var(--text-gray);
+    font-size: 0.85rem;
+}
+
+.review-rating {
+    color: #ffd700;
+    font-size: 1.1rem;
+}
+
+.review-text {
+    color: var(--text-gray);
+    line-height: 1.6;
+}
+
+.no-reviews {
+    text-align: center;
+    color: var(--text-gray);
+    padding: 40px;
+    background: var(--card-bg);
+    border-radius: 10px;
+}
+
+
+.similar-games-section {
+    padding: 60px 20px;
+    background: var(--card-bg);
+}
+
+.similar-games-section h2 {
+    color: var(--primary-color);
+    margin-bottom: 30px;
+    text-align: center;
+}
+.footer-bottom {
+    text-align: center;
+    padding-top: 20px;
+    border-top: 1px solid var(--dark-bg);
+    color: var(--text-gray);
+}
+
+
+.page-header {
+    background: var(--card-bg);
+    padding: 60px 20px;
+    text-align: center;
+}
+
+.page-header h1 {
+    font-size: 2.5rem;
+    color: var(--primary-color);
+    margin-bottom: 10px;
+}
+
+.page-header p {
+    color: var(--text-gray);
+    font-size: 1.1rem;
+}
+
+
+.filters-section {
+    padding: 30px 20px;
+    background: var(--dark-bg);
+}
+
+.filters-container {
+    display: flex;
+    gap: 15px;
+    flex-wrap: wrap;
+    align-items: center;
+}
+
+.filter-group {
+    flex: 1;
+    min-width: 200px;
+}
+
+.filter-input,
+.filter-select {
+    width: 100%;
+    padding: 12px 15px;
+    background: var(--card-bg);
+    border: 2px solid transparent;
+    border-radius: 5px;
+    color: var(--text-white);
+    font-size: 1rem;
+    transition: border-color 0.3s;
+}
+
+.filter-input:focus,
+.filter-select:focus {
+    outline: none;
+    border-color: var(--primary-color);
+}
+
+.filter-select {
+    cursor: pointer;
+}
+
+.btn-secondary {
+    padding: 12px 25px;
+    background: var(--card-bg);
+    border: 2px solid var(--primary-color);
+    color: var(--primary-color);
+    border-radius: 5px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: all 0.3s;
+}
+
+.btn-secondary:hover {
+    background: var(--primary-color);
+    color: var(--dark-bg);
+}
+
+.results-info {
+    margin-top: 20px;
+    text-align: center;
+}
+
+.results-info p {
+    color: var(--text-gray);
+    font-size: 1rem;
+}
+
+
+.games-section {
+    padding: 40px 20px 60px;
+}
+
+.no-results {
+    text-align: center;
+    padding: 60px 20px;
+}
+
+.no-results h3 {
+    font-size: 2rem;
+    color: var(--primary-color);
+    margin-bottom: 10px;
+}
+
+.no-results p {
+    color: var(--text-gray);
+}
+
+
+.btn-get-game {
+    display: inline-block;
+    width: 100%;
+    padding: 12px;
+    background: var(--secondary-color);
+    color: var(--text-white);
+    text-align: center;
+    text-decoration: none;
+    border-radius: 5px;
+    font-weight: bold;
+    margin-top: 10px;
+    transition: background 0.3s;
+}
+
+.btn-get-game:hover {
+    background: var(--primary-color);
+    color: var(--dark-bg);
+}
+
+
+.game-header {
+    background: linear-gradient(135deg, var(--card-bg), var(--dark-bg));
+    padding: 60px 20px;
+}
+
+.game-header-content {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 40px;
+    align-items: center;
+}
+
+.game-header-info h1 {
+    font-size: 2.5rem;
+    color: var(--primary-color);
+    margin-bottom: 15px;
+}
+
+.game-meta {
+    display: flex;
+    gap: 15px;
+    align-items: center;
+    margin-bottom: 15px;
+}
+
+.game-genre-badge {
+    padding: 8px 15px;
+    background: var(--secondary-color);
+    color: var(--text-white);
+    border-radius: 20px;
+    font-size: 0.9rem;
+    font-weight: bold;
+}
+
+.game-rating-large {
+    color: #ffd700;
+    font-size: 1.2rem;
+    font-weight: bold;
+}
+
+.game-developer,
+.game-release {
+    color: var(--text-gray);
+    margin-bottom: 10px;
+}
+
+.game-tags {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+    margin: 20px 0;
+}
+
+.tag-badge {
+    padding: 5px 12px;
+    background: var(--card-bg);
+    border: 1px solid var(--primary-color);
+    color: var(--primary-color);
+    border-radius: 15px;
+    font-size: 0.85rem;
+}
+
+.btn-large {
+    padding: 18px 50px;
+    font-size: 1.1rem;
+    margin-top: 10px;
+}
+
+.game-header-image img {
+    width: 100%;
+    border-radius: 10px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+}
+
+
+.game-description-section {
+    padding: 60px 20px;
+    background: var(--dark-bg);
+}
+
+.game-description-section h2 {
+    color: var(--primary-color);
+    margin-bottom: 20px;
+}
+
+.game-description-section p {
+    color: var(--text-gray);
+    font-size: 1.1rem;
+    line-height: 1.8;
+}
+
+
+.game-trailer-section {
+    padding: 60px 20px;
+    background: var(--card-bg);
+}
+
+.game-trailer-section h2 {
+    color: var(--primary-color);
+    margin-bottom: 30px;
+    text-align: center;
+}
+
+.trailer-container {
+    max-width: 900px;
+    margin: 0 auto;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+}
+
+
+.reviews-section {
+    padding: 60px 20px;
+    background: var(--dark-bg);
+}
+
+.reviews-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 30px;
+}
+
+.reviews-header h2 {
+    color: var(--primary-color);
+}
+
+
+.review-form {
+    background: var(--card-bg);
+    padding: 30px;
+    border-radius: 10px;
+    margin-bottom: 40px;
+}
+
+.review-form h3 {
+    color: var(--primary-color);
+    margin-bottom: 20px;
+}
+
+.form-group {
+    margin-bottom: 20px;
+}
+
+.form-group label {
+    display: block;
+    color: var(--text-gray);
+    margin-bottom: 8px;
+    font-weight: bold;
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+    width: 100%;
+    padding: 12px 15px;
+    background: var(--dark-bg);
+    border: 2px solid transparent;
+    border-radius: 5px;
+    color: var(--text-white);
+    font-size: 1rem;
+    font-family: Arial, sans-serif;
+}
+
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+    outline: none;
+    border-color: var(--primary-color);
+}
+
+.form-actions {
+    display: flex;
+    gap: 15px;
+}
+
+
+.reviews-list {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.review-card {
+    background: var(--card-bg);
+    padding: 25px;
+    border-radius: 10px;
+    border-left: 4px solid var(--primary-color);
+}
+
+.review-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 15px;
+}
+
+.reviewer-info h4 {
+    color: var(--text-white);
+    margin-bottom: 5px;
+}
+
+.review-date {
+    color: var(--text-gray);
+    font-size: 0.85rem;
+}
+
+.review-rating {
+    color: #ffd700;
+    font-size: 1.1rem;
+}
+
+.review-text {
+    color: var(--text-gray);
+    line-height: 1.6;
+}
+
+.no-reviews {
+    text-align: center;
+    color: var(--text-gray);
+    padding: 40px;
+    background: var(--card-bg);
+    border-radius: 10px;
+}
+
+
+.similar-games-section {
+    padding: 60px 20px;
+    background: var(--card-bg);
+}
+
+.similar-games-section h2 {
+    color: var(--primary-color);
+    margin-bottom: 30px;
+    text-align: center;
+}
+
+
+.top-games-showcase {
+    padding: 60px 20px;
+}
+
+.podium-section {
+    margin-bottom: 60px;
+}
+
+.podium-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 30px;
+    margin-top: 30px;
+}
+
+.podium-card {
+    background: var(--card-bg);
+    border-radius: 10px;
+    overflow: hidden;
+    cursor: pointer;
+    transition: transform 0.3s, box-shadow 0.3s;
+    position: relative;
+}
+
+.podium-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 10px 30px rgba(0, 217, 255, 0.3);
+}
+
+.podium-rank {
+    position: absolute;
+    top: 15px;
+    left: 15px;
+    background: var(--dark-bg);
+    padding: 10px 15px;
+    border-radius: 20px;
+    font-size: 1.2rem;
+    font-weight: bold;
+    color: var(--primary-color);
+    z-index: 2;
+}
+
+.podium-image {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+}
+
+.podium-content {
+    padding: 25px;
+}
+
+.podium-content h3 {
+    font-size: 1.5rem;
+    color: var(--text-white);
+    margin-bottom: 10px;
+}
+
+.podium-description {
+    color: var(--text-gray);
+    margin: 15px 0;
+    line-height: 1.6;
+}
+
+
+.top-games-list {
+    margin-top: 60px;
+}
+
+.ranked-games-grid {
+    display: grid;
+    gap: 20px;
+}
+
+.ranked-game-card {
+    display: grid;
+    grid-template-columns: 60px 200px 1fr;
+    gap: 20px;
+    background: var(--card-bg);
+    padding: 20px;
+    border-radius: 10px;
+    align-items: center;
+    transition: transform 0.3s;
+}
+
+.ranked-game-card:hover {
+    transform: translateX(10px);
+    box-shadow: 0 5px 20px rgba(0, 217, 255, 0.2);
+}
+
+.rank-number {
+    font-size: 2rem;
+    font-weight: bold;
+    color: var(--primary-color);
+    text-align: center;
+}
+
+.ranked-image {
+    width: 200px;
+    height: 120px;
+    object-fit: cover;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.ranked-content {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.ranked-content h3 {
+    font-size: 1.3rem;
+    color: var(--text-white);
+    margin: 0;
+}
+
+
+.about-content {
+    padding: 60px 20px;
+}
+
+.about-grid {
+    display: grid;
+    gap: 40px;
+}
+
+.about-section {
+    background: var(--card-bg);
+    padding: 30px;
+    border-radius: 10px;
+    border-left: 4px solid var(--primary-color);
+}
+
+.about-section h2 {
+    color: var(--primary-color);
+    margin-bottom: 20px;
+    font-size: 1.8rem;
+}
+
+.about-section p {
+    color: var(--text-gray);
+    line-height: 1.8;
+    margin-bottom: 15px;
+}
+
+.features-list,
+.tech-list,
+.tech-stack {
+    list-style: none;
+    padding-left: 0;
+}
+
+.features-list li,
+.tech-list li,
+.tech-stack li {
+    color: var(--text-gray);
+    padding: 10px 0;
+    padding-left: 30px;
+    position: relative;
+}
+
+.features-list li::before,
+.tech-list li::before,
+.tech-stack li::before {
+    content: "✓";
+    color: var(--primary-color);
+    font-weight: bold;
+    position: absolute;
+    left: 0;
+}
+
+.disclaimer-box {
+    background: var(--dark-bg);
+    padding: 25px;
+    border-radius: 8px;
+    border: 2px solid var(--secondary-color);
+}
+
+.disclaimer-box p {
+    color: var(--text-white);
+    margin-bottom: 15px;
+}
+
+.disclaimer-box p:last-child {
+    margin-bottom: 0;
+}
+
+.disclaimer-box strong {
+    color: var(--secondary-color);
+}

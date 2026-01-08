@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="SHB-X - Your ultimate game discovery platform. Browse, review, and find your next favorite game.">
+    <title>SHB-X - Game Discovery Platform</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+  
+    <nav class="navbar">
+        <div class="container">
+            <div class="nav-brand">
+                <h1>SHB-X</h1>
+                <span class="tagline">Game Hub</span>
+            </div>
+            
+            <ul class="nav-menu">
+                <li><a href="index.html" class="active">Home</a></li>
+                <li><a href="games.html">All Games</a></li>
+                <li><a href="top-games.html">Top Games</a></li>
+                <li><a href="about.html">About</a></li>
+            </ul>
+            
+            <div class="nav-toggle" id="navToggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+   
+    <section class="hero">
+        <div class="slideshow-container">
+            <div class="slide slide1">
+                <img src="./assests/images/placeholders/img1.jpeg" alt="Gaming Setup">
+            </div>
+            <div class="slide slide2">
+                <img src="./assests/images/placeholders/img2.jpeg" alt="Gaming Controller">
+            </div>
+            <div class="slide slide3">
+                <img src="./assests/images/placeholders/img3.jpeg" alt="Gaming Action">
+            </div>
+        </div>
+        
+        <div class="hero-content">
+            <h2>Discover Your Next Favorite Game</h2>
+            <p>Browse thousands of games, read reviews, and find the perfect title for you</p>
+            
+            
+            <div class="search-container">
+                <input type="text" id="searchInput" placeholder="Search for games..." class="search-input">
+                <button class="search-btn" id="searchBtn">Search</button>
+            </div>
+        </div>
+    </section>
+
+   
+    <section class="featured-section">
+        <div class="container">
+            <h2 class="section-title">Featured Games</h2>
+            <div class="games-grid" id="featuredGames">
+                
+            </div>
+            <div class="view-all-container">
+                <a href="games.html" class="btn-primary">View All Games</a>
+            </div>
+        </div>
+    </section>
+
+    
+    <section class="stats-section">
+        <div class="container">
+            <div class="stats-grid">
+                <div class="stat-card">
+                    <h3 id="totalGames">50+</h3>
+                    <p>Games Listed</p>
+                </div>
+                <div class="stat-card">
+                    <h3 id="totalReviews">200+</h3>
+                    <p>User Reviews</p>
+                </div>
+                <div class="stat-card">
+                    <h3>100%</h3>
+                    <p>Free to Browse</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>SHB-X</h3>
+                    <p>Your go-to platform for game discovery and reviews.</p>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="games.html">Browse Games</a></li>
+                        <li><a href="top-games.html">Top Rated</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Disclaimer</h4>
+                    <p>SHB-X does not host or distribute games. All game links redirect to official stores.</p>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2025 SHB-X. College Project. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+   
+    <script src="js/data.js"></script>
+    <script src="js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Browse all games on SHB-X - Your ultimate game discovery platform">
+    <title>All Games - SHB-X</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+   
+    <nav class="navbar">
+        <div class="container">
+            <div class="nav-brand">
+                <h1>SHB-X</h1>
+                <span class="tagline">Game Hub</span>
+            </div>
+            
+            <ul class="nav-menu">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="games.html" class="active">All Games</a></li>
+                <li><a href="top-games.html">Top Games</a></li>
+                <li><a href="about.html">About</a></li>
+            </ul>
+            
+            <div class="nav-toggle" id="navToggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <div class="container">
+            <h1>Browse All Games</h1>
+            <p>Discover your next adventure from our collection</p>
+        </div>
+    </section>
+
+  
+    <section class="filters-section">
+        <div class="container">
+            <div class="filters-container">
+            
+                <div class="filter-group">
+                    <input type="text" id="gameSearchInput" placeholder="Search games..." class="filter-input">
+                </div>
+                
+                
+                <div class="filter-group">
+                    <select id="genreFilter" class="filter-select">
+                        <option value="all">All Genres</option>
+                        <option value="rpg">RPG</option>
+                        <option value="action">Action</option>
+                        <option value="fps">FPS</option>
+                        <option value="horror">Horror</option>
+                        <option value="roguelike">Roguelike</option>
+                        <option value="action rpg">Action RPG</option>
+                    </select>
+                </div>
+                
+                
+                <div class="filter-group">
+                    <select id="sortFilter" class="filter-select">
+                        <option value="rating">Sort by Rating</option>
+                        <option value="title">Sort by Title</option>
+                        <option value="newest">Newest First</option>
+                    </select>
+                </div>
+                
+                
+                <button id="clearFilters" class="btn-secondary">Clear Filters</button>
+            </div>
+            
+            
+            <div class="results-info">
+                <p id="resultsCount">Showing all games</p>
+            </div>
+        </div>
+    </section>
+
+    
+    <section class="games-section">
+        <div class="container">
+            <div class="games-grid" id="allGamesGrid">
+    
+            </div>
+            
+    
+            <div id="noResults" class="no-results" style="display: none;">
+                <h3>No games found</h3>
+                <p>Try adjusting your filters or search terms</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>SHB-X</h3>
+                    <p>Your go-to platform for game discovery and reviews.</p>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="games.html">Browse Games</a></li>
+                        <li><a href="top-games.html">Top Rated</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Disclaimer</h4>
+                    <p>SHB-X does not host or distribute games. All game links redirect to official stores.</p>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2025 SHB-X. College Project. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/data.js"></script>
+    <script src="js/main.js"></script>
+    <script src="js/games.js"></script>
+</body>
+</html>

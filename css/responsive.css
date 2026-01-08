@@ -1,0 +1,1100 @@
+
+@media (max-width: 768px) {
+    /* Navigation */
+    .nav-menu {
+        position: fixed;
+        left: -100%;
+        top: 70px;
+        flex-direction: column;
+        background-color: var(--card-bg);
+        width: 100%;
+        text-align: center;
+        transition: 0.3s;
+        box-shadow: 0 10px 27px rgba(0, 0, 0, 0.05);
+        padding: 20px 0;
+        gap: 0;
+    }
+
+    .nav-menu.active {
+        left: 0;
+    }
+
+    .nav-menu li {
+        padding: 15px 0;
+        width: 100%;
+    }
+
+    .nav-toggle {
+        display: flex;
+    }
+
+    /* Hero Section */
+    .hero {
+        padding: 60px 20px;
+        min-height: 400px;
+    }
+
+    .hero h2 {
+        font-size: 1.8rem;
+    }
+
+    .hero p {
+        font-size: 1rem;
+    }
+
+    .search-container {
+        flex-direction: column;
+    }
+
+    .search-input,
+    .search-btn {
+        width: 100%;
+    }
+
+    /* Games Grid */
+    .games-grid {
+        grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+        gap: 20px;
+    }
+
+    /* Stats Grid */
+    .stats-grid {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+
+    /* Footer */
+    .footer-content {
+        grid-template-columns: 1fr;
+        gap: 30px;
+        text-align: center;
+    }
+}
+
+/* Mobile Devices (480px and below) */
+@media (max-width: 480px) {
+    /* Navigation */
+    .nav-brand h1 {
+        font-size: 1.5rem;
+    }
+
+    .tagline {
+        font-size: 0.8rem;
+    }
+
+    /* Hero Section */
+    .hero {
+        padding: 40px 15px;
+        min-height: 350px;
+    }
+
+    .hero h2 {
+        font-size: 1.5rem;
+    }
+
+    .hero p {
+        font-size: 0.9rem;
+    }
+
+    /* Section Titles */
+    .section-title {
+        font-size: 1.5rem;
+    }
+
+    /* Games Grid */
+    .games-grid {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+
+    /* Game Cards */
+    .game-card-content {
+        padding: 15px;
+    }
+
+    .game-card-title {
+        font-size: 1rem;
+    }
+
+    /* Stats */
+    .stat-card {
+        padding: 20px;
+    }
+
+    .stat-card h3 {
+        font-size: 2rem;
+    }
+
+    /* Buttons */
+    .btn-primary {
+        padding: 12px 30px;
+        font-size: 0.9rem;
+    }
+
+    /* Footer */
+    .footer {
+        padding: 30px 15px 15px;
+    }
+
+    .footer-section h3,
+    .footer-section h4 {
+        font-size: 1.2rem;
+    }
+}
+
+
+@media (min-width: 1400px) {
+    .container {
+        max-width: 1400px;
+    }
+
+    .games-grid {
+        grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+    }
+}
+
+
+.footer-bottom {
+    text-align: center;
+    padding-top: 20px;
+    border-top: 1px solid var(--dark-bg);
+    color: var(--text-gray);
+}
+
+
+.page-header {
+    background: var(--card-bg);
+    padding: 60px 20px;
+    text-align: center;
+}
+
+.page-header h1 {
+    font-size: 2.5rem;
+    color: var(--primary-color);
+    margin-bottom: 10px;
+}
+
+.page-header p {
+    color: var(--text-gray);
+    font-size: 1.1rem;
+}
+
+/* Filters Section */
+.filters-section {
+    padding: 30px 20px;
+    background: var(--dark-bg);
+}
+
+.filters-container {
+    display: flex;
+    gap: 15px;
+    flex-wrap: wrap;
+    align-items: center;
+}
+
+.filter-group {
+    flex: 1;
+    min-width: 200px;
+}
+
+.filter-input,
+.filter-select {
+    width: 100%;
+    padding: 12px 15px;
+    background: var(--card-bg);
+    border: 2px solid transparent;
+    border-radius: 5px;
+    color: var(--text-white);
+    font-size: 1rem;
+    transition: border-color 0.3s;
+}
+
+.filter-input:focus,
+.filter-select:focus {
+    outline: none;
+    border-color: var(--primary-color);
+}
+
+.filter-select {
+    cursor: pointer;
+}
+
+.btn-secondary {
+    padding: 12px 25px;
+    background: var(--card-bg);
+    border: 2px solid var(--primary-color);
+    color: var(--primary-color);
+    border-radius: 5px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: all 0.3s;
+}
+
+.btn-secondary:hover {
+    background: var(--primary-color);
+    color: var(--dark-bg);
+}
+
+.results-info {
+    margin-top: 20px;
+    text-align: center;
+}
+
+.results-info p {
+    color: var(--text-gray);
+    font-size: 1rem;
+}
+
+/* Games Section */
+.games-section {
+    padding: 40px 20px 60px;
+}
+
+.no-results {
+    text-align: center;
+    padding: 60px 20px;
+}
+
+.no-results h3 {
+    font-size: 2rem;
+    color: var(--primary-color);
+    margin-bottom: 10px;
+}
+
+.no-results p {
+    color: var(--text-gray);
+}
+
+/* Get Game Button */
+.btn-get-game {
+    display: inline-block;
+    width: 100%;
+    padding: 12px;
+    background: var(--secondary-color);
+    color: var(--text-white);
+    text-align: center;
+    text-decoration: none;
+    border-radius: 5px;
+    font-weight: bold;
+    margin-top: 10px;
+    transition: background 0.3s;
+}
+
+.btn-get-game:hover {
+    background: var(--primary-color);
+    color: var(--dark-bg);
+}
+
+.footer-bottom {
+    text-align: center;
+    padding-top: 20px;
+    border-top: 1px solid var(--dark-bg);
+    color: var(--text-gray);
+}
+
+/* ============================
+   GAMES PAGE STYLES
+============================ */
+.page-header {
+    background: var(--card-bg);
+    padding: 60px 20px;
+    text-align: center;
+}
+
+.page-header h1 {
+    font-size: 2.5rem;
+    color: var(--primary-color);
+    margin-bottom: 10px;
+}
+
+.page-header p {
+    color: var(--text-gray);
+    font-size: 1.1rem;
+}
+
+/* Filters Section */
+.filters-section {
+    padding: 30px 20px;
+    background: var(--dark-bg);
+}
+
+.filters-container {
+    display: flex;
+    gap: 15px;
+    flex-wrap: wrap;
+    align-items: center;
+}
+
+.filter-group {
+    flex: 1;
+    min-width: 200px;
+}
+
+.filter-input,
+.filter-select {
+    width: 100%;
+    padding: 12px 15px;
+    background: var(--card-bg);
+    border: 2px solid transparent;
+    border-radius: 5px;
+    color: var(--text-white);
+    font-size: 1rem;
+    transition: border-color 0.3s;
+}
+
+.filter-input:focus,
+.filter-select:focus {
+    outline: none;
+    border-color: var(--primary-color);
+}
+
+.filter-select {
+    cursor: pointer;
+}
+
+.btn-secondary {
+    padding: 12px 25px;
+    background: var(--card-bg);
+    border: 2px solid var(--primary-color);
+    color: var(--primary-color);
+    border-radius: 5px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: all 0.3s;
+}
+
+.btn-secondary:hover {
+    background: var(--primary-color);
+    color: var(--dark-bg);
+}
+
+.results-info {
+    margin-top: 20px;
+    text-align: center;
+}
+
+.results-info p {
+    color: var(--text-gray);
+    font-size: 1rem;
+}
+
+/* Games Section */
+.games-section {
+    padding: 40px 20px 60px;
+}
+
+.no-results {
+    text-align: center;
+    padding: 60px 20px;
+}
+
+.no-results h3 {
+    font-size: 2rem;
+    color: var(--primary-color);
+    margin-bottom: 10px;
+}
+
+.no-results p {
+    color: var(--text-gray);
+}
+
+/* Get Game Button */
+.btn-get-game {
+    display: inline-block;
+    width: 100%;
+    padding: 12px;
+    background: var(--secondary-color);
+    color: var(--text-white);
+    text-align: center;
+    text-decoration: none;
+    border-radius: 5px;
+    font-weight: bold;
+    margin-top: 10px;
+    transition: background 0.3s;
+}
+
+.btn-get-game:hover {
+    background: var(--primary-color);
+    color: var(--dark-bg);
+}
+
+/* ============================
+   GAME DETAILS PAGE STYLES
+============================ */
+.game-header {
+    background: linear-gradient(135deg, var(--card-bg), var(--dark-bg));
+    padding: 60px 20px;
+}
+
+.game-header-content {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 40px;
+    align-items: center;
+}
+
+.game-header-info h1 {
+    font-size: 2.5rem;
+    color: var(--primary-color);
+    margin-bottom: 15px;
+}
+
+.game-meta {
+    display: flex;
+    gap: 15px;
+    align-items: center;
+    margin-bottom: 15px;
+}
+
+.game-genre-badge {
+    padding: 8px 15px;
+    background: var(--secondary-color);
+    color: var(--text-white);
+    border-radius: 20px;
+    font-size: 0.9rem;
+    font-weight: bold;
+}
+
+.game-rating-large {
+    color: #ffd700;
+    font-size: 1.2rem;
+    font-weight: bold;
+}
+
+.game-developer,
+.game-release {
+    color: var(--text-gray);
+    margin-bottom: 10px;
+}
+
+.game-tags {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+    margin: 20px 0;
+}
+
+.tag-badge {
+    padding: 5px 12px;
+    background: var(--card-bg);
+    border: 1px solid var(--primary-color);
+    color: var(--primary-color);
+    border-radius: 15px;
+    font-size: 0.85rem;
+}
+
+.btn-large {
+    padding: 18px 50px;
+    font-size: 1.1rem;
+    margin-top: 10px;
+}
+
+.game-header-image img {
+    width: 100%;
+    border-radius: 10px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+}
+
+/* Game Description */
+.game-description-section {
+    padding: 60px 20px;
+    background: var(--dark-bg);
+}
+
+.game-description-section h2 {
+    color: var(--primary-color);
+    margin-bottom: 20px;
+}
+
+.game-description-section p {
+    color: var(--text-gray);
+    font-size: 1.1rem;
+    line-height: 1.8;
+}
+
+/* Trailer Section */
+.game-trailer-section {
+    padding: 60px 20px;
+    background: var(--card-bg);
+}
+
+.game-trailer-section h2 {
+    color: var(--primary-color);
+    margin-bottom: 30px;
+    text-align: center;
+}
+
+.trailer-container {
+    max-width: 900px;
+    margin: 0 auto;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+}
+
+/* Reviews Section */
+.reviews-section {
+    padding: 60px 20px;
+    background: var(--dark-bg);
+}
+
+.reviews-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 30px;
+}
+
+.reviews-header h2 {
+    color: var(--primary-color);
+}
+
+/* Review Form */
+.review-form {
+    background: var(--card-bg);
+    padding: 30px;
+    border-radius: 10px;
+    margin-bottom: 40px;
+}
+
+.review-form h3 {
+    color: var(--primary-color);
+    margin-bottom: 20px;
+}
+
+.form-group {
+    margin-bottom: 20px;
+}
+
+.form-group label {
+    display: block;
+    color: var(--text-gray);
+    margin-bottom: 8px;
+    font-weight: bold;
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+    width: 100%;
+    padding: 12px 15px;
+    background: var(--dark-bg);
+    border: 2px solid transparent;
+    border-radius: 5px;
+    color: var(--text-white);
+    font-size: 1rem;
+    font-family: Arial, sans-serif;
+}
+
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+    outline: none;
+    border-color: var(--primary-color);
+}
+
+.form-actions {
+    display: flex;
+    gap: 15px;
+}
+
+/* Reviews List */
+.reviews-list {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.review-card {
+    background: var(--card-bg);
+    padding: 25px;
+    border-radius: 10px;
+    border-left: 4px solid var(--primary-color);
+}
+
+.review-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 15px;
+}
+
+.reviewer-info h4 {
+    color: var(--text-white);
+    margin-bottom: 5px;
+}
+
+.review-date {
+    color: var(--text-gray);
+    font-size: 0.85rem;
+}
+
+.review-rating {
+    color: #ffd700;
+    font-size: 1.1rem;
+}
+
+.review-text {
+    color: var(--text-gray);
+    line-height: 1.6;
+}
+
+.no-reviews {
+    text-align: center;
+    color: var(--text-gray);
+    padding: 40px;
+    background: var(--card-bg);
+    border-radius: 10px;
+}
+
+/* Similar Games */
+.similar-games-section {
+    padding: 60px 20px;
+    background: var(--card-bg);
+}
+
+.similar-games-section h2 {
+    color: var(--primary-color);
+    margin-bottom: 30px;
+    text-align: center;
+}
+
+
+.top-games-showcase {
+    padding: 60px 20px;
+}
+
+.podium-section {
+    margin-bottom: 60px;
+}
+
+.podium-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 30px;
+    margin-top: 30px;
+}
+
+.podium-card {
+    background: var(--card-bg);
+    border-radius: 10px;
+    overflow: hidden;
+    cursor: pointer;
+    transition: transform 0.3s, box-shadow 0.3s;
+    position: relative;
+}
+
+.podium-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 10px 30px rgba(0, 217, 255, 0.3);
+}
+
+.podium-rank {
+    position: absolute;
+    top: 15px;
+    left: 15px;
+    background: var(--dark-bg);
+    padding: 10px 15px;
+    border-radius: 20px;
+    font-size: 1.2rem;
+    font-weight: bold;
+    color: var(--primary-color);
+    z-index: 2;
+}
+
+.podium-image {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+}
+
+.podium-content {
+    padding: 25px;
+}
+
+.podium-content h3 {
+    font-size: 1.5rem;
+    color: var(--text-white);
+    margin-bottom: 10px;
+}
+
+.podium-description {
+    color: var(--text-gray);
+    margin: 15px 0;
+    line-height: 1.6;
+}
+
+/* Ranked Games List */
+.top-games-list {
+    margin-top: 60px;
+}
+
+.ranked-games-grid {
+    display: grid;
+    gap: 20px;
+}
+
+.ranked-game-card {
+    display: grid;
+    grid-template-columns: 60px 200px 1fr;
+    gap: 20px;
+    background: var(--card-bg);
+    padding: 20px;
+    border-radius: 10px;
+    align-items: center;
+    transition: transform 0.3s;
+}
+
+.ranked-game-card:hover {
+    transform: translateX(10px);
+    box-shadow: 0 5px 20px rgba(0, 217, 255, 0.2);
+}
+
+.rank-number {
+    font-size: 2rem;
+    font-weight: bold;
+    color: var(--primary-color);
+    text-align: center;
+}
+
+.ranked-image {
+    width: 200px;
+    height: 120px;
+    object-fit: cover;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.ranked-content {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.ranked-content h3 {
+    font-size: 1.3rem;
+    color: var(--text-white);
+    margin: 0;
+}
+
+
+.about-content {
+    padding: 60px 20px;
+}
+
+.about-grid {
+    display: grid;
+    gap: 40px;
+}
+
+.about-section {
+    background: var(--card-bg);
+    padding: 30px;
+    border-radius: 10px;
+    border-left: 4px solid var(--primary-color);
+}
+
+.about-section h2 {
+    color: var(--primary-color);
+    margin-bottom: 20px;
+    font-size: 1.8rem;
+}
+
+.about-section p {
+    color: var(--text-gray);
+    line-height: 1.8;
+    margin-bottom: 15px;
+}
+
+.features-list,
+.tech-list,
+.tech-stack {
+    list-style: none;
+    padding-left: 0;
+}
+
+.features-list li,
+.tech-list li,
+.tech-stack li {
+    color: var(--text-gray);
+    padding: 10px 0;
+    padding-left: 30px;
+    position: relative;
+}
+
+.features-list li::before,
+.tech-list li::before,
+.tech-stack li::before {
+    content: "✓";
+    color: var(--primary-color);
+    font-weight: bold;
+    position: absolute;
+    left: 0;
+}
+
+.disclaimer-box {
+    background: var(--dark-bg);
+    padding: 25px;
+    border-radius: 8px;
+    border: 2px solid var(--secondary-color);
+}
+
+.disclaimer-box p {
+    color: var(--text-white);
+    margin-bottom: 15px;
+}
+
+.disclaimer-box p:last-child {
+    margin-bottom: 0;
+}
+
+.disclaimer-box strong {
+    color: var(--secondary-color);
+}
+
+
+@media (max-width: 768px) {
+    /* Navigation */
+    .nav-menu {
+        position: fixed;
+        left: -100%;
+        top: 70px;
+        flex-direction: column;
+        background-color: var(--card-bg);
+        width: 100%;
+        text-align: center;
+        transition: 0.3s;
+        box-shadow: 0 10px 27px rgba(0, 0, 0, 0.05);
+        padding: 20px 0;
+        gap: 0;
+    }
+
+    .nav-menu.active {
+        left: 0;
+    }
+
+    .nav-menu li {
+        padding: 15px 0;
+        width: 100%;
+    }
+
+    .nav-toggle {
+        display: flex;
+    }
+
+    /* Hero Section */
+    .hero {
+        padding: 60px 20px;
+        min-height: 400px;
+    }
+
+    .hero h2 {
+        font-size: 1.8rem;
+    }
+
+    .hero p {
+        font-size: 1rem;
+    }
+
+    .search-container {
+        flex-direction: column;
+    }
+
+    .search-input,
+    .search-btn {
+        width: 100%;
+    }
+
+    /* Games Grid */
+    .games-grid {
+        grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+        gap: 20px;
+    }
+
+    /* Stats Grid */
+    .stats-grid {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+
+    /* Footer */
+    .footer-content {
+        grid-template-columns: 1fr;
+        gap: 30px;
+        text-align: center;
+    }
+}
+
+
+@media (max-width: 480px) {
+    
+    .nav-brand h1 {
+        font-size: 1.5rem;
+    }
+
+    .tagline {
+        font-size: 0.8rem;
+    }
+
+    
+    .hero {
+        padding: 40px 15px;
+        min-height: 350px;
+    }
+
+    .hero h2 {
+        font-size: 1.5rem;
+    }
+
+    .hero p {
+        font-size: 0.9rem;
+    }
+
+
+    .section-title {
+        font-size: 1.5rem;
+    }
+
+    .games-grid {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+
+    .game-card-content {
+        padding: 15px;
+    }
+
+    .game-card-title {
+        font-size: 1rem;
+    }
+
+
+    .stat-card {
+        padding: 20px;
+    }
+
+    .stat-card h3 {
+        font-size: 2rem;
+    }
+
+
+    .btn-primary {
+        padding: 12px 30px;
+        font-size: 0.9rem;
+    }
+
+    .footer {
+        padding: 30px 15px 15px;
+    }
+
+    .footer-section h3,
+    .footer-section h4 {
+        font-size: 1.2rem;
+    }
+}
+
+
+@media (min-width: 1400px) {
+    .container {
+        max-width: 1400px;
+    }
+
+    .games-grid {
+        grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+    }
+}
+
+
+@media (max-width: 768px) {
+    
+    .game-header-content {
+        grid-template-columns: 1fr;
+        gap: 30px;
+    }
+
+    .game-header-info h1 {
+        font-size: 1.8rem;
+    }
+
+    .game-meta {
+        flex-wrap: wrap;
+    }
+
+    .trailer-container iframe {
+        height: 300px;
+    }
+
+    .reviews-header {
+        flex-direction: column;
+        gap: 15px;
+        align-items: flex-start;
+    }
+
+    .form-actions {
+        flex-direction: column;
+    }
+
+    .form-actions button {
+        width: 100%;
+    }
+
+    
+    .podium-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .ranked-game-card {
+        grid-template-columns: 1fr;
+        gap: 15px;
+    }
+
+    .rank-number {
+        font-size: 1.5rem;
+    }
+
+    .ranked-image {
+        width: 100%;
+        height: 200px;
+    }
+
+   
+    .about-section {
+        padding: 20px;
+    }
+
+    .about-section h2 {
+        font-size: 1.5rem;
+    }
+}
+
+@media (max-width: 480px) {
+   
+    .btn-large {
+        padding: 15px 30px;
+        font-size: 1rem;
+    }
+
+    .game-tags {
+        gap: 8px;
+    }
+
+    .tag-badge {
+        font-size: 0.75rem;
+        padding: 4px 10px;
+    }
+
+    .trailer-container iframe {
+        height: 250px;
+    }
+
+  
+    .review-card {
+        padding: 20px;
+    }
+
+    .review-header {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 10px;
+    }
+}

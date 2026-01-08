@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Game details, reviews, and ratings on SHB-X">
+    <title>Game Details - SHB-X</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="container">
+            <div class="nav-brand">
+                <h1>SHB-X</h1>
+                <span class="tagline">Game Hub</span>
+            </div>
+            
+            <ul class="nav-menu">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="games.html">All Games</a></li>
+                <li><a href="top-games.html">Top Games</a></li>
+                <li><a href="about.html">About</a></li>
+            </ul>
+            
+            <div class="nav-toggle" id="navToggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <section class="game-header" id="gameHeader">
+        <div class="container">
+            <div class="game-header-content">
+                <div class="game-header-info">
+                    <h1 id="gameTitle">Loading...</h1>
+                    <div class="game-meta">
+                        <span class="game-genre-badge" id="gameGenre"></span>
+                        <span class="game-rating-large" id="gameRating"></span>
+                    </div>
+                    <p class="game-developer" id="gameDeveloper"></p>
+                    <p class="game-release" id="gameRelease"></p>
+                    <div class="game-tags" id="gameTags"></div>
+                    <a href="#" id="getSteamBtn" target="_blank" class="btn-primary btn-large">Get on Steam</a>
+                </div>
+                <div class="game-header-image">
+                    <img id="gameImage" src="" alt="Game Image">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    
+    <section class="game-description-section">
+        <div class="container">
+            <h2>About This Game</h2>
+            <p id="gameDescription"></p>
+        </div>
+    </section>
+
+    <section class="game-trailer-section">
+        <div class="container">
+            <h2>Watch Trailer</h2>
+            <div class="trailer-container">
+                <iframe id="gameTrailer" width="100%" height="500" frameborder="0" allowfullscreen></iframe>
+            </div>
+        </div>
+    </section>
+
+    <section class="reviews-section">
+        <div class="container">
+            <div class="reviews-header">
+                <h2>User Reviews</h2>
+                <button class="btn-primary" id="writeReviewBtn">Write a Review</button>
+            </div>
+
+            
+            <div class="review-form" id="reviewForm" style="display: none;">
+                <h3>Write Your Review</h3>
+                <form id="reviewSubmitForm">
+                    <div class="form-group">
+                        <label for="reviewerName">Your Name</label>
+                        <input type="text" id="reviewerName" required placeholder="Enter your name">
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="reviewRating">Rating</label>
+                        <select id="reviewRating" required>
+                            <option value="">Select rating</option>
+                            <option value="5">5 Stars - Excellent</option>
+                            <option value="4">4 Stars - Good</option>
+                            <option value="3">3 Stars - Average</option>
+                            <option value="2">2 Stars - Poor</option>
+                            <option value="1">1 Star - Terrible</option>
+                        </select>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="reviewText">Your Review</label>
+                        <textarea id="reviewText" rows="5" required placeholder="Share your thoughts about this game..."></textarea>
+                    </div>
+                    
+                    <div class="form-actions">
+                        <button type="submit" class="btn-primary">Submit Review</button>
+                        <button type="button" class="btn-secondary" id="cancelReviewBtn">Cancel</button>
+                    </div>
+                </form>
+            </div>
+
+        
+            <div class="reviews-list" id="reviewsList">
+                <p class="no-reviews">No reviews yet. Be the first to review!</p>
+            </div>
+        </div>
+    </section>
+
+   
+    <section class="similar-games-section">
+        <div class="container">
+            <h2>Similar Games</h2>
+            <div class="games-grid" id="similarGames"></div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>SHB-X</h3>
+                    <p>Your go-to platform for game discovery and reviews.</p>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="games.html">Browse Games</a></li>
+                        <li><a href="top-games.html">Top Rated</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Disclaimer</h4>
+                    <p>SHB-X does not host or distribute games. All game links redirect to official stores.</p>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2025 SHB-X. College Project. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+   
+    <script src="js/data.js"></script>
+    <script src="js/main.js"></script>
+    <script src="js/details.js"></script>
+</body>
+</html>
